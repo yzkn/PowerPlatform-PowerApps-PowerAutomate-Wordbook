@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="utf-8"?>
+<savedqueries xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+  <savedquery>
+    <IsCustomizable>1</IsCustomizable>
+    <CanBeDeleted>0</CanBeDeleted>
+    <isquickfindquery>0</isquickfindquery>
+    <isprivate>0</isprivate>
+    <isdefault>1</isdefault>
+    <savedqueryid>{46df03c9-69d9-442f-a54e-6e8126ffe438}</savedqueryid>
+    <layoutxml>
+      <grid name="resultset" jump="ya_eng" select="1" icon="1" preview="1">
+        <row name="result" id="ya_wordid">
+          <cell name="ya_eng" width="300" />
+          <cell name="ya_jpn" width="294" />
+          <cell name="ya_notes" width="300" />
+          <cell name="ya_partofspeech" width="100" />
+          <cell name="ya_correctcount" width="110" />
+          <cell name="ya_wrongcount" width="110" />
+          <cell name="ya_lastlearnedon" width="120" />
+        </row>
+      </grid>
+    </layoutxml>
+    <querytype>0</querytype>
+    <fetchxml>
+      <fetch version="1.0" mapping="logical">
+        <entity name="ya_word">
+          <attribute name="ya_wordid" />
+          <attribute name="ya_eng" />
+          <order attribute="ya_eng" descending="false" />
+          <filter type="and">
+            <condition attribute="statecode" operator="eq" value="0" />
+          </filter>
+          <attribute name="ya_jpn" />
+          <attribute name="ya_notes" />
+          <attribute name="ya_partofspeech" />
+          <attribute name="ya_correctcount" />
+          <attribute name="ya_wrongcount" />
+          <attribute name="ya_lastlearnedon" />
+        </entity>
+      </fetch>
+    </fetchxml>
+    <IntroducedVersion>1.0</IntroducedVersion>
+    <LocalizedNames>
+      <LocalizedName description="アクティブなWords" languagecode="1041" />
+    </LocalizedNames>
+  </savedquery>
+</savedqueries>
